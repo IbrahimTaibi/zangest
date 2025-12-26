@@ -1,0 +1,365 @@
+.app {
+  min-height: 100vh;
+  background-color: #000;
+  overflow-x: hidden;
+}
+
+/* Container for constrained content width */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Header */
+.header {
+  padding: 1rem 0;
+  width: 100%;
+}
+
+.navbar-wrapper {
+  position: relative;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 3rem;
+  background: linear-gradient(90deg, #CC4D00, #FE9B24);
+  padding: 0.75rem 2rem;
+  position: relative;
+  clip-path: polygon(
+    60px 0,
+    calc(100% - 20px) 0,
+    100% 30%,
+    calc(100% - 60px) 100%,
+    20px 100%,
+    0 70%
+  );
+}
+
+/* Logo */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  padding-left: 4.5rem;
+}
+
+.logo-img {
+  height: 2rem;
+  width: auto;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  margin-left: 3rem;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Oxanium', sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  transition: opacity 0.2s;
+}
+
+.nav-links a:hover {
+  opacity: 0.7;
+}
+
+.nav-links a.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Sign In Button */
+.nav-signin {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  padding: 0.5rem 2.5rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  margin-left: auto;
+  margin-right: 2rem;
+}
+
+.nav-signin:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Hero Container */
+.hero-container {
+  position: relative;
+  width: 100%;
+}
+
+.hero-container::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: calc(70vh + 8px);
+  background: linear-gradient(90deg, #CC4D00, #FE9B24);
+  clip-path: polygon(
+    0% 0%,
+    100% 0%,
+    100% 65.7%,
+    62% 75.7%,
+    60% 85.7%,
+    0% 100%
+  );
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Hero Section */
+.hero {
+  height: 70vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  overflow: hidden;
+  clip-path: polygon(
+    0% 0%,
+    100% 0%,
+    100% 65%,
+    62% 75%,
+    60% 85%,
+    0% 100%
+  );
+  z-index: 1;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.85);
+  z-index: 0;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Hero Content Wrapper */
+.hero-content-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content-wrapper .container {
+  width: 100%;
+}
+
+/* Hero Content */
+.hero-content {
+  text-align: left;
+  max-width: 600px;
+}
+
+.hero-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 50px;
+  color: #fff;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.hero-title .highlight {
+  color: #FE9B24;
+}
+
+.hero-subtitle {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  font-size: 18px;
+  color: #fff;
+  margin-top: 1.5rem;
+  line-height: 1.4;
+  max-width: 80%;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #CC4D00, #FE9B24);
+  color: #fff;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 25px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(254, 155, 36, 0.4);
+}
+
+.btn-outline {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  padding: 0.75rem 2rem;
+  border-radius: 25px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-outline:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+}
+
+/* Hero Pagination */
+.hero-pagination {
+  position: absolute;
+  bottom: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 1400px;
+  padding: 0 2rem;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  z-index: 10;
+}
+
+.pagination-arrow {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.pagination-arrow svg {
+  stroke: #fff;
+}
+
+.pagination-arrow:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: scale(1.1);
+}
+
+.pagination-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.pagination-dot:hover {
+  transform: scale(1.2);
+}
+
+.pagination-dot.active {
+  width: 30px;
+  border-radius: 5px;
+  background: #FE9B24;
+}
+
+/* Sponsors Section */
+.sponsors {
+  width: 100%;
+  padding: 3rem 0;
+  box-sizing: border-box;
+}
+
+.sponsors .container {
+  padding: 0 2rem;
+}
+
+.sponsors-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sponsors-row img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.sponsors-row .sponsor-tynass {
+  height: 50px;
+}
+
+.sponsors-row .sponsor-hyper {
+  position: relative;
+  top: 4px;
+}
+
+/* Hero Character */
+.hero-character {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  height: 90%;
+  width: auto;
+  object-fit: contain;
+  z-index: 0;
+  pointer-events: none;
+}
+
+
+
+
+
